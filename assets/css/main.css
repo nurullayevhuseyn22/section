@@ -1,0 +1,54 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+.container {
+  background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/hero/h1_hero.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+.container .section-text {
+  width: 80%;
+  margin: 0 auto;
+}
+.container .section-text h1 {
+  font-family: sans-serif;
+}
+.container .section-text span,
+.container .section-text h1,
+.container .section-text p {
+  margin-bottom: 20px;
+}
+.container .section-text span {
+  color: red;
+}
+.container .section-text .section-btn {
+  width: 70%;
+}
+.container .section-text .section-btn button {
+  width: 25%;
+  padding: 10px;
+  background-color: red;
+  color: white;
+  border: none;
+}
+
+section {
+  width: 100%;
+}
+section .section-two {
+  width: 80%;
+}
+section .section-two .sectionCard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
